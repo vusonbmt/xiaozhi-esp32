@@ -1,0 +1,21 @@
+# Board-specific configuration for bread-compact-wifi
+# Vietnamese language and custom wake word settings
+
+# Language: Vietnamese
+CONFIG_LANGUAGE_VI_VN=y
+
+# Wake Word: Using built-in English wake words (no Chinese character issues)
+# Options: ALEXA, HIESP, HILEXIN, etc.
+CONFIG_SR_WN_WN9_NIHAOXIAOZHI_TTS=n
+CONFIG_SR_WN_WN9_HIESP=y
+
+# Or use Custom Wake Word with Multinet (Vietnamese pinyin-style)
+# Uncomment below lines to use custom wake word instead of built-in
+# CONFIG_USE_CUSTOM_WAKE_WORD=y
+# CONFIG_USE_AFE_WAKE_WORD=n
+# CONFIG_CUSTOM_WAKE_WORD="xin chao"
+# CONFIG_CUSTOM_WAKE_WORD_DISPLAY="Xin Chao"
+# CONFIG_CUSTOM_WAKE_WORD_THRESHOLD=20
+
+# OLED Display type (SSD1306 128x64 based on the wiring diagram)
+CONFIG_OLED_SSD1306_128X64=y
